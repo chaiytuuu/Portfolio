@@ -24,11 +24,11 @@ function Portfolio() {
     <main>
       <section className="hero" id="home">
         <div>
-          <small><i/> Open to work</small>
+          <small><i/> DYSL-SM, DRDO</small>
           <h1>Chaitanya<br/><span>Prakash</span></h1>
           <b className="print">Pandiri Chaitanya Prakash · Hyderabad · {email}</b>
-          <h2>Software Developer &amp; Data Analyst</h2>
-          <p>I'm a computer science graduate from Hyderabad. I build software with Java and Python and explore data with SQL and Power BI.</p>
+          <h2>Project Engineer · Artificial Intelligence</h2>
+          <p>I'm building a small language model (SLM) with DYSL-SM at DRDO. I also develop software in Python and Java and analyze data with SQL and Power BI.</p>
           <div className="actions">
             <a className="button orange" href="#project">View project <ArrowDown size={18}/></a>
             <button className="button" onClick={()=>window.print()}><FileText size={18}/> Save résumé</button>
@@ -41,7 +41,9 @@ function Portfolio() {
           <figcaption><MapPin size={17}/> Hyderabad, India</figcaption>
         </figure>
       </section>
-      <aside>{[['Java',CodeXml],['Python',Terminal],['SQL',Database],['Power BI',ChartColumn]].map(([name,Icon])=>
+      <aside aria-label="Skills">
+        <div className="ai"><small>AI skills</small>Small language model development · Natural language processing (NLP)</div>
+        {[['Java',CodeXml],['Python',Terminal],['SQL',Database],['Power BI',ChartColumn]].map(([name,Icon])=>
         <b key={name}><Icon/>{name}</b>)}</aside>
       <section id="project">
         <small>Academic project</small>
@@ -55,6 +57,7 @@ function Portfolio() {
       <section id="experience">
         <small>Experience &amp; education</small>
         {[
+          ['Project Engineer','DYSL-SM, DRDO · Small language model development','Present'],
           ['Slash Mark','Internship','6 months'],
           ['Palo Alto Networks','Internship','2 months'],
           ['Computer Science & Engineering','Annamacharya Institute of Technology & Sciences, Tirupati','2020 – 2024'],
