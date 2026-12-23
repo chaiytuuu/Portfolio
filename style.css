@@ -61,6 +61,8 @@ article h2{margin-top:18px}
 footer a{font-size:14px}
 }
 @media print{
+section>small{break-after:avoid}
+.row{break-inside:avoid}
 :root{background:white;font-size:11pt}
 body{width:100%}
 header,footer,figure,.actions,.social,article a,article svg,h1,.hero small{display:none}

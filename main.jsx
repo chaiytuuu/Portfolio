@@ -55,14 +55,29 @@ function Portfolio() {
         </article>
       </section>
       <section id="experience">
-        <small>Experience &amp; education</small>
+        <small>Experience &amp; certifications</small>
         {[
           ['Project Engineer','DYSL-SM, DRDO · Small language model development','Present'],
           ['Slash Mark','Internship','6 months'],
           ['Palo Alto Networks','Internship','2 months'],
-          ['Computer Science & Engineering','Annamacharya Institute of Technology & Sciences, Tirupati','2020 – 2024'],
           ['Certifications','Java Training (Spoken Tutorial), IBM Cloud Essentials, Power BI','']
         ].map(([name,info,time])=><div className="row" key={name}><b>{name}</b><div>{info}</div><time>{time}</time></div>)}
+      </section>
+      <section id="education">
+        <small>Education</small>
+        {[
+          ['MBA, Data Science and Analytics','Yenepoya University, Mangalore, Karnataka','2026 – Apr 2028','In progress'],
+          ['M.Tech, Computer Science and Engineering','Anurag University, Hyderabad, Telangana','2025 – Apr 2027','In progress'],
+          ['B.Tech, Computer Science and Engineering','Annamacharya Institute of Technology and Sciences, Tirupati, Andhra Pradesh','2020 – 2024','GPA 7.33/10'],
+          ['Intermediate, MPC','Bhashyam IIT-JEE Junior College, Guntur, Andhra Pradesh','2018 – 2020','GPA 7.90/10'],
+          ['Secondary education','Bhashyam E.M. High School, Rayavaram, Andhra Pradesh','2017 – 2018','GPA 9.7/10']
+        ].map(([degree,school,years,result])=>(
+          <div className="row" key={degree}>
+            <b>{degree}</b>
+            <div>{school}</div>
+            <div>{years}<br/><b>{result}</b></div>
+          </div>
+        ))}
       </section>
     </main>
     <footer id="contact"><small>Get in touch</small>
