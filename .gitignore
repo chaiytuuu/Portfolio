@@ -1,0 +1,7 @@
+.tools/
+node_modules/
+dist/
+.vercel/
+/photo.jpg
+/PCP-3.pdf
+.env*
